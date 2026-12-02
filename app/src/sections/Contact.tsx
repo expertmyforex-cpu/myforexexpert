@@ -9,8 +9,8 @@ const CONTACT_DETAILS = [
   {
     icon: MessageCircle,
     label: 'WhatsApp',
-    value: '+92 3127777880',
-    href: 'https://wa.me/923127777880',
+    value: '+44 7400750375',
+    href: 'https://wa.me/447400750375',
     color: '#00FF99',
   },
   {
