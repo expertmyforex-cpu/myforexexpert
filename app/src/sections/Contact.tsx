@@ -16,8 +16,8 @@ const CONTACT_DETAILS = [
   {
     icon: Mail,
     label: 'Email',
-    value: 'support@myforexexpert.com',
-    href: 'mailto:support@myforexexpert.com',
+    value: 'expertmyforex@gmail.com',
+    href: 'mailto:expertmyforex@gmail.com',
     color: '#FFD700',
   },
   {
