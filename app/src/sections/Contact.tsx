@@ -139,8 +139,7 @@ export default function Contact() {
                 Get instant updates, support, and connect with other traders using MY FOREX EXPERT.
               </p>
               <a
-                href="‎Follow the 𝐌𝐲𝐅𝐨𝐫𝐞𝐱𝐄𝐱𝐩𝐞𝐫𝐭.𝐜𝐨𝐦 channel on WhatsApp: https://whatsapp.com/channel/0029VaLWTnoAe5VnvdXWeM2A"
-                target="_blank"
+                 href="https://whatsapp.com/channel/0029VaLWTnoAe5VnvdXWeM2A"
                 rel="noopener noreferrer"
                 className="inline-flex font-display font-bold text-[15px] bg-[#25D366] text-white px-10 py-4 rounded-lg hover:brightness-110 transition-all duration-300"
               >
